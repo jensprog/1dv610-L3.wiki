@@ -5,5 +5,5 @@
 | UnitConversionService | 10 ml to dl | 1 dl      | 1 dl    | Testing the conversion module     | Pass          |
 | handleIncompatibleUnitException | 10 xx to dl              |  Incompatible units: xx to dl      | Incompatible units: xx to dl       |                                   |     Pass          |
 | removeConversionByIndex  |  "Remove"-button clicked           |   Conversion is removed from the list        |  Conversion is removed from the list       |       "Remove"-button deletes one conversion from list                            |     Pass          |
-| Row 4                 |             |           |         |                                   |               |
-| Row 5                 |             |           |         |                                   |               |
+| clearConversionHistory   |   "Clear History"-button          |   The whole list of conversions is deleted        | The whole list of conversions is deleted         |    "Clear History"-button deletes the whole list                             |     Pass          |
+| getConversionHistory         |    Displays a list of conversions saved in session storage         |  Displaying a list of conversions         |  Diplaying a list of conversions       |       Displays a history of recipes with different conversions             |   Pass            |
