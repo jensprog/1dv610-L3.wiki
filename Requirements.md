@@ -1,7 +1,8 @@
 # L3 Cooking Recipe Calculator
 
-1. Manuell input av receptnamn.
-2. Manuell input av ingrediens.
-3. Väljer vilken konvertering som ska göras via rullista.
-4. Appen tar måtten och konverterar med min modul.
-5. Sparas i sessionStorage.
+1. Manual input of recipe name.
+2. Manual input of ingredient.
+3. Choose the unit to convert from and convert to in scroll menu.
+4. The app takes the amount, source unit and target unit and convert.
+5. Result is presented in a new view.
+6. Result is stored in session storage in a separate view.
